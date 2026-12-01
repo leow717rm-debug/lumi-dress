@@ -1,129 +1,125 @@
-
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#F7E9E9">
-<title>LUMI DRESS</title>
-<style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #FFF9F0;
-  color: #795B5A;
-  padding-bottom: 85px;
-}
-header {
-  background: #F7E9E9;
-  text-align: center;
-  padding: 22px;
-  letter-spacing: 4px;
-  font-family: Georgia, serif;
-  font-size: 26px;
-}
-.hero {
-  background: linear-gradient(135deg,#F7E9E9,#FFF9F0);
-  text-align: center;
-  padding: 65px 20px;
-}
-h1 {
-  font-family: Georgia, serif;
-  font-size: 36px;
-  letter-spacing: 3px;
-}
-button {
-  background: #795B5A;
-  color: white;
-  border: none;
-  border-radius: 25px;
-  padding: 14px 28px;
-  cursor: pointer;
-}
-section {
-  padding: 24px;
-  text-align: center;
-}
-.products {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 15px;
-  max-width: 650px;
-  margin: auto;
-}
-.product {
-  background: white;
-  padding: 12px;
-  border-radius: 16px;
-}
-.photo {
-  background: #F7E9E9;
-  border-radius: 12px;
-  aspect-ratio: 3/4;
-  display: grid;
-  place-items: center;
-  font-size: 65px;
-}
-nav {
-  position: fixed;
-  bottom: 0;
-  width: 100%;
-  background: white;
-  display: flex;
-  justify-content: space-around;
-  padding: 20px 5px;
-  border-top: 1px solid #EADADA;
-}
-a {
-  color: #795B5A;
-  text-decoration: none;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta name="theme-color" content="#F7E9E9">
+  <meta name="description" content="LUMI DRESS｜韓系甜美、高級簡約女性服飾與洋裝（PWA 互動示範原型）">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="LUMI DRESS">
+  <title>LUMI DRESS｜讓每一天，都穿出自己的甜美。</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-
-<header id="home">LUMI DRESS</header>
-
-<div class="hero">
-  <small>KOREAN SWEET FASHION</small>
-  <h1>LUMI DRESS</h1>
-  <p>Your Sweet Style, Your Way.</p>
-  <p>讓每一天，都穿出自己的甜美。</p>
-  <button onclick="location.hash='products'">
-    探索最新商品
-  </button>
-</div>
-
-<section id="products">
-  <h2>NEW ARRIVALS</h2>
-  <p>甜美新品・即將上市</p>
-  <div class="products">
-    <div class="product">
-      <div class="photo">👗</div>
-      <h3>韓系甜美洋裝</h3>
-      <p>敬請期待</p>
-    </div>
-    <div class="product">
-      <div class="photo">🎀</div>
-      <h3>浪漫蝴蝶結洋裝</h3>
-      <p>敬請期待</p>
-    </div>
+  <!-- Top Announcement & Offline Status Strip -->
+  <div class="announcement-bar" role="status">
+    <span>✿ LUMI DRESS FINAL 測試 App｜不扣款・請勿輸入真實個資｜全館示範優惠碼 <strong>LUMI100</strong> / <strong>SWEET15</strong> / <strong>FREESHIP</strong></span>
+    <span class="status-pill" id="networkStatusPill">
+      <span class="status-dot" id="networkStatusDot"></span>
+      <span id="networkStatusText">線上瀏覽中・支援離線快取</span>
+    </span>
   </div>
-</section>
 
-<section id="about">
-  <h2>ABOUT LUMI</h2>
-  <p>專屬於你的韓系甜美女裝品牌。</p>
-  <small>© LUMI DRESS</small>
-</section>
+  <!-- Sticky Site Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <button type="button" class="brand-lockup" data-action="navigate" data-route="home" aria-label="回到 LUMI DRESS 首頁">
+        <img src="./icon-192.png" alt="LUMI DRESS 品牌圖示" class="brand-icon">
+        <span class="brand-text-wrap">
+          <span class="brand-name">LUMI DRESS</span>
+          <span class="brand-sub">Korean Sweet Atelier</span>
+        </span>
+      </button>
 
-<nav>
-  <a href="#home">⌂ 首頁</a>
-  <a href="#products">♡ 商品</a>
-  <a href="#about">✿ 品牌</a>
-</nav>
+      <nav class="desktop-nav" aria-label="主導覽列">
+        <button type="button" class="nav-link" data-action="navigate" data-route="home">首頁</button>
+        <button type="button" class="nav-link" data-action="navigate" data-route="catalog">全館商品</button>
+        <button type="button" class="nav-link" data-action="navigate" data-route="wishlist">我的收藏</button>
+        <button type="button" class="nav-link" data-action="navigate" data-route="orders">訂單原型</button>
+        <button type="button" class="nav-link" data-action="navigate" data-route="member">會員原型</button>
+        <button type="button" class="nav-link" data-action="navigate" data-route="admin">後台原型</button>
+      </nav>
 
+      <div class="header-actions">
+        <button type="button" class="icon-btn install-pill" id="installPwaBtn" data-action="open-install" title="安裝 PWA 手機桌面 App">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="btn-label">安裝 App</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-action="navigate" data-route="wishlist" aria-label="查看商品收藏">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="badge-count hidden" id="wishlistBadge">0</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-action="open-cart" aria-label="開啟購物車">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z" stroke-linejoin="round"/><path d="M9 7a3 3 0 016 0" stroke-linecap="round"/></svg>
+          <span class="badge-count hidden" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Dynamic View Root -->
+  <main id="appRoot" class="main-container" tabindex="-1"></main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p><a href="./studio.html">V5 智慧營運中心</a> · <a href="./purchase.html">預購採購管理（本機測試）</a> · <a href="./supplier.html">供應商工作台</a></p><p><strong>LUMI DRESS</strong>｜讓每一天，都穿出自己的甜美。</p>
+    <p>本網站為離線優先 PWA 示範原型（NT$0 靜態架構），所有商品、優惠券、訂單、會員與後台管理皆僅儲存於您的瀏覽器本機，無真實金流或個資收集。</p>
+  </footer>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="手機版底部導覽">
+    <button type="button" class="bottom-nav-item" data-action="navigate" data-route="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z" stroke-linejoin="round"/></svg>
+      <span>首頁</span>
+    </button>
+    <button type="button" class="bottom-nav-item" data-action="navigate" data-route="catalog">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg>
+      <span>逛逛</span>
+    </button>
+    <button type="button" class="bottom-nav-item" data-action="navigate" data-route="wishlist">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke-linejoin="round"/></svg>
+      <span>收藏</span>
+    </button>
+    <button type="button" class="bottom-nav-item" data-action="navigate" data-route="orders">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5" stroke-linecap="round"/></svg>
+      <span>訂單</span>
+    </button>
+    <button type="button" class="bottom-nav-item" data-action="navigate" data-route="member">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0116 0" stroke-linecap="round"/></svg>
+      <span>我的</span>
+    </button>
+  </nav>
+
+  <!-- Slide-Over Cart & Coupon Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" data-action="close-cart"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="購物車抽屜" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <strong style="font-size:17px;">我的購物袋</strong>
+        <div style="font-size:12px;color:var(--rose-muted);">示範購物車・不會進行真實扣款</div>
+      </div>
+      <button type="button" class="icon-btn" data-action="close-cart" aria-label="關閉購物車">✕</button>
+    </div>
+    <div class="drawer-body" id="cartDrawerBody"></div>
+    <div class="drawer-footer" id="cartDrawerFooter"></div>
+  </aside>
+
+  <!-- Reusable Modal (Checkout Demo / PWA Install Guide / Admin Edit) -->
+  <div class="modal-backdrop" id="appModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-dialog" id="appModalContent"></div>
+  </div>
+
+  <!-- Toast Notification Root -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
 </body>
 </html>
-

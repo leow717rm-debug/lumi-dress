@@ -1,29 +1,70 @@
-
 {
   "id": "./",
-  "name": "LUMI DRESS",
+  "name": "LUMI DRESS｜韓系甜美精品女裝",
   "short_name": "LUMI DRESS",
-  "description": "韓系甜美女裝品牌",
+  "description": "LUMI DRESS 雙平台購物 App 測試版，不提供真實交易。",
   "lang": "zh-Hant",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#FFF9F0",
   "theme_color": "#F7E9E9",
+  "categories": [
+    "shopping",
+    "lifestyle",
+    "fashion"
+  ],
   "icons": [
     {
       "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     },
     {
       "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "精選商品",
+      "short_name": "逛逛商品",
+      "url": "./index.html#catalog",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "我的收藏",
+      "short_name": "商品收藏",
+      "url": "./index.html#wishlist",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "示範訂單",
+      "short_name": "訂單查詢",
+      "url": "./index.html#orders",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     }
   ]
 }
-
