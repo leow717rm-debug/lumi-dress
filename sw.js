@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lumi-dress-pwa-final-public-1';
+const CACHE_NAME = 'lumi-dress-pwa-morning-rebrand-2';
 const OFFLINE_URL = './offline.html';
 
 const PRECACHE_ASSETS = [

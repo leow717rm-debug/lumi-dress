@@ -1,5 +1,5 @@
 /* ============================================================
-   LUMI DRESS - 全端前端 PWA 主應用邏輯（示範原型・CSP 安全強化版）
+   晨光衣櫥 - 全端前端 PWA 主應用邏輯（示範原型・CSP 安全強化版）
    ============================================================ */
 
 (function () {
@@ -339,7 +339,7 @@
       <section class="hero-section">
         <div class="hero-content">
           <span class="hero-eyebrow">✿ KOREAN SWEET ATELIER · 2026 LOOKBOOK</span>
-          <h1 class="hero-title">LUMI DRESS</h1>
+          <h1 class="hero-title">晨光衣櫥</h1>
           <p class="hero-slogan">讓每一天，都穿出自己的甜美。</p>
           <p class="hero-desc">以柔和霧粉、溫潤奶油白與玫瑰棕調性，打造專屬於韓系溫柔系女孩的洋裝與日常穿搭。支援一鍵手機安裝與離線瀏覽（全站為示範原型資料）。</p>
           <div class="hero-cta-group">
@@ -349,9 +349,9 @@
           </div>
         </div>
         <div class="hero-media">
-          <img src="./assets/hero-lookbook.svg" alt="LUMI DRESS 韓系甜美洋裝展示視覺">
+          <img src="./assets/hero-lookbook.svg" alt="晨光衣櫥 韓系甜美洋裝展示視覺">
           <div class="hero-media-badge">
-            <img src="./icon-192.png" alt="LUMI DRESS 品牌徽章">
+            <img src="./icon-192.png" alt="晨光衣櫥 品牌徽章">
             <div>
               <div style="font-size:12px;font-weight:700;color:var(--rose-dark);">早春甜美示範系列</div>
               <div style="font-size:11px;color:var(--rose-muted);">滿 NT$2,000 示範免運｜輸入 LUMI100 再折百</div>
@@ -398,11 +398,11 @@
       </section>
 
       <section class="brand-story-card" aria-label="品牌故事與系統說明">
-        <img src="./icon-512.png" alt="LUMI DRESS 經典緞帶櫻花標誌" class="brand-story-emblem">
+        <img src="./icon-512.png" alt="晨光衣櫥 品牌標誌" class="brand-story-emblem">
         <div>
-          <div class="section-eyebrow">ABOUT LUMI DRESS</div>
+          <div class="section-eyebrow">關於晨光衣櫥</div>
           <h2 class="section-title" style="margin-bottom:8px;">溫柔但不失態度的韓系日常美學</h2>
-          <p style="margin:0;font-size:14px;color:var(--rose-muted);">LUMI DRESS 誕生於對「日常儀式感」的喜愛——不需要等到特別節日，一件剪裁恰到好處的霧粉洋裝或奶油針織，就能讓平凡的一天閃閃發亮。</p>
+          <p style="margin:0;font-size:14px;color:var(--rose-muted);">晨光衣櫥 誕生於對「日常儀式感」的喜愛——不需要等到特別節日，一件剪裁恰到好處的霧粉洋裝或奶油針織，就能讓平凡的一天閃閃發亮。</p>
           <div class="brand-pillars">
             <div class="pillar-card">
               <strong>📱 PWA 離線可逛</strong>
@@ -831,8 +831,8 @@
           <div class="form-field">
             <label for="memberPickup">示範取貨點偏好（非真實宅配地址）</label>
             <select id="memberPickup" class="select-control">
-              <option ${m.pickupPreference.includes('微風南山') ? 'selected' : ''}>台北微風南山 LUMI 示範快閃櫃位（無真實地址收集）</option>
-              <option ${m.pickupPreference.includes('勤美') ? 'selected' : ''}>台中勤美誠品 LUMI 示範體驗點（無真實地址收集）</option>
+              <option ${m.pickupPreference.includes('微風南山') ? 'selected' : ''}>台北微風南山 晨光衣櫥 示範快閃櫃位（無真實地址收集）</option>
+              <option ${m.pickupPreference.includes('勤美') ? 'selected' : ''}>台中勤美誠品 晨光衣櫥 示範體驗點（無真實地址收集）</option>
               <option ${m.pickupPreference.includes('超商') ? 'selected' : ''}>示範超商純取貨代碼（無真實地址收集）</option>
             </select>
           </div>
@@ -1249,7 +1249,7 @@
       const result = await state.deferredInstallPrompt.userChoice;
       state.deferredInstallPrompt = null;
       if (result && result.outcome === 'accepted') {
-        showToast('感謝安裝 LUMI DRESS！已加入您的裝置主畫面');
+        showToast('感謝安裝 晨光衣櫥！已加入您的裝置主畫面');
       }
       return;
     }
@@ -1258,18 +1258,18 @@
     const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone;
     openModal(`
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-        <h2 style="margin:0;font-size:20px;">安裝 LUMI DRESS 手機 App</h2>
+        <h2 style="margin:0;font-size:20px;">安裝 晨光衣櫥 手機 App</h2>
         <button type="button" class="icon-btn" data-action="close-modal" aria-label="關閉">✕</button>
       </div>
       <div style="display:flex;align-items:center;gap:14px;background:var(--blush-soft);padding:14px;border-radius:16px;margin-bottom:14px;">
-        <img src="./icon-192.png" alt="LUMI DRESS App 圖示" style="width:60px;height:60px;border-radius:16px;">
+        <img src="./icon-192.png" alt="晨光衣櫥 App 圖示" style="width:60px;height:60px;border-radius:16px;">
         <div>
-          <strong>LUMI DRESS PWA</strong>
+          <strong>晨光衣櫥 PWA</strong>
           <div style="font-size:12px;color:var(--rose-muted);">使用現有品牌圖示・支援離線瀏覽與全螢幕體驗</div>
         </div>
       </div>
       ${isStandalone ? `
-        <p style="font-size:14px;">✨ 您目前已經在獨立 App 模式中運行 LUMI DRESS！</p>
+        <p style="font-size:14px;">✨ 您目前已經在獨立 App 模式中運行 晨光衣櫥！</p>
       ` : `
         <div style="font-size:13px;line-height:1.8;color:var(--rose-dark);">
           <p style="margin:0 0 8px;"><strong>Android / Chrome / Edge：</strong>開啟 HTTPS 網址後，點擊網址列「安裝」圖示或瀏覽器選單中的「安裝應用程式」。</p>
@@ -1584,7 +1584,7 @@
         Object.values(STORAGE_KEYS).forEach((k) => localStorage.removeItem(k));
         initState();
         render(true);
-        showToast('已還原 LUMI DRESS 初始示範資料');
+        showToast('已還原 晨光衣櫥 初始示範資料');
         break;
     }
   }
@@ -1682,7 +1682,7 @@
       showToast(`示範訂單 ${newOrder.id} 已建立！`);
       navigate('orders');
     } else if (action === 'save-member') {
-      state.member.nickname = document.getElementById('memberNickname').value.trim() || 'LUMI 甜心示範會員';
+      state.member.nickname = document.getElementById('memberNickname').value.trim() || '晨光衣櫥 甜心示範會員';
       state.member.pickupPreference = document.getElementById('memberPickup').value;
       persistAll();
       render(true);

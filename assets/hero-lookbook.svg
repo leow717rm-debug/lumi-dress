@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="晨光衣櫥 韓系甜美早春 Lookbook">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7E9E9"/>
+      <stop offset="55%" stop-color="#FFF9F0"/>
+      <stop offset="100%" stop-color="#F4E1E1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="55%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F7E9E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silkPink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF2F2"/>
+      <stop offset="45%" stop-color="#F0D0D2"/>
+      <stop offset="100%" stop-color="#DFB4B6"/>
+    </linearGradient>
+    <linearGradient id="creamSilk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6EBDD"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#795B5A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="440" cy="240" r="280" fill="url(#glow)"/>
+  <!-- Minimalist Boutique Arch -->
+  <path d="M190 560 L190 220 A210 210 0 0 1 610 220 L610 560" fill="none" stroke="#DFC5C5" stroke-width="2"/>
+  <path d="M210 560 L210 228 A190 190 0 0 1 590 228 L590 560" fill="#FFF9F0" fill-opacity="0.55" stroke="#EAD4D4" stroke-width="1"/>
+  <!-- Boutique Brass Rack -->
+  <line x1="150" y1="110" x2="650" y2="110" stroke="#9D7D7B" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="150" cy="110" r="6" fill="#795B5A"/>
+  <circle cx="650" cy="110" r="6" fill="#795B5A"/>
+  <!-- Secondary Cream Dress on Left -->
+  <g opacity="0.72" transform="translate(-115, 10) scale(0.86)">
+    <path d="M350 120 L370 105 L390 120" fill="none" stroke="#9D7D7B" stroke-width="2.5"/>
+    <path d="M335 150 C345 135 395 135 405 150 L416 245 L324 245 Z" fill="url(#creamSilk)" stroke="#DFCEBE"/>
+    <path d="M324 245 C305 335 280 415 268 465 C330 482 410 482 472 465 C460 415 435 335 416 245 Z" fill="url(#creamSilk)" stroke="#DFCEBE"/>
+  </g>
+  <!-- Center Signature Satin Bow Dress -->
+  <g filter="url(#softShadow)">
+    <!-- Hanger -->
+    <path d="M400 110 C400 97 412 92 412 101 C412 106 404 108 400 112" fill="none" stroke="#795B5A" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M325 152 L400 120 L475 152" fill="none" stroke="#9D7D7B" stroke-width="3" stroke-linecap="round"/>
+    <!-- Puff Sleeves -->
+    <ellipse cx="322" cy="182" rx="28" ry="34" transform="rotate(14 322 182)" fill="url(#silkPink)" stroke="#D4ACAC"/>
+    <ellipse cx="478" cy="182" rx="28" ry="34" transform="rotate(-14 478 182)" fill="url(#silkPink)" stroke="#D4ACAC"/>
+    <!-- Bodice -->
+    <path d="M342 152 Q400 176 458 152 L446 258 Q400 266 354 258 Z" fill="url(#silkPink)" stroke="#D4ACAC" stroke-width="1.2"/>
+    <!-- Sweetheart Neckline Detail -->
+    <path d="M358 158 Q380 184 400 170 Q420 184 442 158" fill="none" stroke="#FFF9F0" stroke-width="2"/>
+    <!-- Flowing A-line Skirt -->
+    <path d="M354 258 C320 350 282 430 265 505 C355 530 445 530 535 505 C518 430 480 350 446 258 Z" fill="url(#silkPink)" stroke="#D4ACAC" stroke-width="1.2"/>
+    <!-- Pleat Folds -->
+    <path d="M378 265 Q360 390 335 516" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2"/>
+    <path d="M400 266 Q400 395 400 522" fill="none" stroke="#C89B9D" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M422 265 Q440 390 465 516" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2"/>
+    <!-- Satin Waist Bow -->
+    <g transform="translate(400, 258)">
+      <path d="M-48 0 C-56 -22 -18 -24 -4 -4 L-4 4 C-18 22 -54 20 -48 0 Z" fill="#E8BFC2" stroke="#B9878A"/>
+      <path d="M48 0 C56 -22 18 -24 4 -4 L4 4 C18 22 54 20 48 0 Z" fill="#E8BFC2" stroke="#B9878A"/>
+      <path d="M-8 6 L-30 62 L-14 54 L-2 10 Z" fill="#E2B5B8" stroke="#B9878A"/>
+      <path d="M8 6 L30 62 L14 54 L2 10 Z" fill="#E2B5B8" stroke="#B9878A"/>
+      <rect x="-8" y="-8" width="16" height="16" rx="6" fill="#D9A3A7" stroke="#795B5A"/>
+    </g>
+  </g>
+  <!-- Decorative Sparkles & Petals -->
+  <g fill="#795B5A" opacity="0.45">
+    <path d="M140 240 L144 252 L156 256 L144 260 L140 272 L136 260 L124 256 L136 252 Z"/>
+    <path d="M665 185 L668 194 L677 197 L668 200 L665 209 L662 200 L653 197 L662 194 Z"/>
+    <circle cx="620" cy="430" r="4"/>
+    <circle cx="185" cy="445" r="3"/>
+  </g>
+  <!-- Soft Sakura Blossom Accent -->
+  <g transform="translate(615, 475)" opacity="0.85">
+    <circle cx="0" cy="-18" r="14" fill="#FBE5E7" stroke="#DFB4B6"/>
+    <circle cx="17" cy="-6" r="14" fill="#FBE5E7" stroke="#DFB4B6"/>
+    <circle cx="11" cy="14" r="14" fill="#FBE5E7" stroke="#DFB4B6"/>
+    <circle cx="-11" cy="14" r="14" fill="#FBE5E7" stroke="#DFB4B6"/>
+    <circle cx="-17" cy="-6" r="14" fill="#FBE5E7" stroke="#DFB4B6"/>
+    <circle cx="0" cy="0" r="7" fill="#E7C29E"/>
+  </g>
+</svg>

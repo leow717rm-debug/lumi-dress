@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="奶油蕾絲泡泡袖長洋裝">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9F0"/>
+      <stop offset="100%" stop-color="#F7E9E9"/>
+    </linearGradient>
+    <linearGradient id="creamDress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#FAF1E4"/>
+      <stop offset="100%" stop-color="#EFE0CE"/>
+    </linearGradient>
+    <filter id="sh2" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#795B5A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg2)"/>
+  <ellipse cx="300" cy="725" rx="175" ry="22" fill="#E6D2C6" opacity="0.5"/>
+  <g filter="url(#sh2)">
+    <path d="M300 85 C300 68 316 64 316 75 C316 82 305 85 300 90" fill="none" stroke="#795B5A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M210 138 L300 98 L390 138" fill="none" stroke="#9B7B7A" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Puff Sleeves -->
+    <circle cx="198" cy="186" r="44" fill="url(#creamDress)" stroke="#D9C6B4"/>
+    <circle cx="402" cy="186" r="44" fill="url(#creamDress)" stroke="#D9C6B4"/>
+    <!-- Bodice -->
+    <path d="M225 142 Q300 172 375 142 L355 292 Q300 302 245 292 Z" fill="url(#creamDress)" stroke="#D9C6B4" stroke-width="1.5"/>
+    <!-- Peter Pan Lace Collar -->
+    <path d="M242 146 Q268 194 300 170 Q332 194 358 146" fill="#FFFFFF" stroke="#D2BBA6" stroke-width="2" stroke-dasharray="5 3"/>
+    <!-- Pearls down bodice -->
+    <circle cx="300" cy="196" r="4" fill="#FFFDF9" stroke="#C9B29C"/>
+    <circle cx="300" cy="222" r="4" fill="#FFFDF9" stroke="#C9B29C"/>
+    <circle cx="300" cy="248" r="4" fill="#FFFDF9" stroke="#C9B29C"/>
+    <circle cx="300" cy="274" r="4" fill="#FFFDF9" stroke="#C9B29C"/>
+    <!-- Tiered Maxi Skirt -->
+    <path d="M245 292 C215 375 188 430 174 475 C255 496 345 496 426 475 C412 430 385 375 355 292 Z" fill="url(#creamDress)" stroke="#D9C6B4"/>
+    <path d="M174 475 C148 560 124 630 112 695 C235 726 365 726 488 695 C476 630 452 560 426 475 Z" fill="url(#creamDress)" stroke="#D9C6B4"/>
+    <!-- Scalloped Lace Hem -->
+    <path d="M116 688 Q145 706 174 692 Q203 708 232 694 Q266 710 300 696 Q334 710 368 694 Q397 708 426 692 Q455 706 484 688" fill="none" stroke="#CBB29E" stroke-width="2.5"/>
+  </g>
+</svg>

@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "LUMI DRESS｜韓系甜美精品女裝",
-  "short_name": "LUMI DRESS",
-  "description": "LUMI DRESS 雙平台購物 App 測試版，不提供真實交易。",
+  "name": "晨光衣櫥｜韓系甜美精品女裝",
+  "short_name": "晨光衣櫥",
+  "description": "晨光衣櫥 雙平台購物 App 測試版，不提供真實交易。",
   "lang": "zh-Hant",
   "start_url": "./index.html",
   "scope": "./",

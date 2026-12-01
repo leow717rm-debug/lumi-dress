@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="柔霧緞面蝴蝶結洋裝">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7E9E9"/>
+      <stop offset="100%" stop-color="#FFF9F0"/>
+    </linearGradient>
+    <linearGradient id="dress1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCEFEF"/>
+      <stop offset="50%" stop-color="#EFCBCE"/>
+      <stop offset="100%" stop-color="#DFAEB2"/>
+    </linearGradient>
+    <filter id="sh1" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#795B5A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg1)"/>
+  <ellipse cx="300" cy="705" rx="165" ry="24" fill="#E3CACA" opacity="0.5"/>
+  <g filter="url(#sh1)">
+    <!-- Hanger -->
+    <path d="M300 95 C300 76 318 72 318 84 C318 91 306 94 300 100" fill="none" stroke="#795B5A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M210 148 L300 108 L390 148" fill="none" stroke="#9B7B7A" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Straps & Puff Sleeves -->
+    <ellipse cx="206" cy="195" rx="34" ry="44" transform="rotate(14 206 195)" fill="url(#dress1)" stroke="#C9989C"/>
+    <ellipse cx="394" cy="195" rx="34" ry="44" transform="rotate(-14 394 195)" fill="url(#dress1)" stroke="#C9989C"/>
+    <!-- Bodice -->
+    <path d="M228 154 Q300 192 372 154 L356 296 Q300 308 244 296 Z" fill="url(#dress1)" stroke="#C9989C" stroke-width="1.5"/>
+    <path d="M244 168 Q272 198 300 184 Q328 198 356 168" fill="none" stroke="#FFF9F0" stroke-width="2.5"/>
+    <!-- Skirt -->
+    <path d="M244 296 C198 425 148 545 126 655 C240 692 360 692 474 655 C452 545 402 425 356 296 Z" fill="url(#dress1)" stroke="#C9989C" stroke-width="1.5"/>
+    <path d="M275 304 Q245 470 212 670" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.5"/>
+    <path d="M300 306 L300 678" fill="none" stroke="#BE8A8E" stroke-opacity="0.4" stroke-width="2"/>
+    <path d="M325 304 Q355 470 388 670" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.5"/>
+    <!-- Signature Satin Bow -->
+    <g transform="translate(300, 298)">
+      <path d="M-58 0 C-68 -26 -22 -28 -6 -5 L-6 5 C-22 28 -66 24 -58 0 Z" fill="#E6B6BA" stroke="#A67478" stroke-width="1.5"/>
+      <path d="M58 0 C68 -26 22 -28 6 -5 L6 5 C22 28 66 24 58 0 Z" fill="#E6B6BA" stroke="#A67478" stroke-width="1.5"/>
+      <path d="M-10 8 L-36 86 L-16 74 L-2 12 Z" fill="#DFAAB0" stroke="#A67478"/>
+      <path d="M10 8 L36 86 L16 74 L2 12 Z" fill="#DFAAB0" stroke="#A67478"/>
+      <rect x="-10" y="-10" width="20" height="20" rx="7" fill="#D1959B" stroke="#795B5A"/>
+    </g>
+  </g>
+</svg>

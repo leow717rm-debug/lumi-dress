@@ -1,5 +1,5 @@
 /* ============================================================
-   LUMI DRESS 示範資料模組（非真實商品與交易）
+   晨光衣櫥 示範資料模組（非真實商品與交易）
    ============================================================ */
 
 window.LUMI_CATEGORIES = [
@@ -218,7 +218,7 @@ window.LUMI_DEFAULT_PRODUCTS = [
     sizes: ['F'],
     material: '韓國絲絨織帶、仿天然貝殼珍珠、防滑鍍金鴨嘴夾',
     fitNote: '三件套組設計，可單獨夾於半頭或疊搭編髮，快速提升造型完整度。',
-    description: '專為 LUMI DRESS 洋裝系列搭配設計的髮飾禮盒組，手感柔軟的絲絨蝴蝶結搭配溫潤珍珠，低調點亮甜美氣質。',
+    description: '專為 晨光衣櫥 洋裝系列搭配設計的髮飾禮盒組，手感柔軟的絲絨蝴蝶結搭配溫潤珍珠，低調點亮甜美氣質。',
     sizeChart: [
       { size: 'F', bust: '蝴蝶結寬 12 cm', waist: '緞帶長 16 cm', length: '珍珠夾 7 cm' }
     ]
@@ -255,11 +255,11 @@ window.LUMI_DEMO_COUPONS = [
 
 window.LUMI_DEFAULT_MEMBER = {
   id: 'LUMI-DEMO-001',
-  nickname: 'LUMI 甜心示範會員',
+  nickname: '晨光衣櫥 甜心示範會員',
   tier: '玫瑰粉鑽會員（原型）',
   points: 680,
   birthdayGift: '生日當月贈示範折價券 NT$200',
-  pickupPreference: '台北微風南山 LUMI 示範快閃櫃位（無真實地址收集）',
+  pickupPreference: '台北微風南山 晨光衣櫥 示範快閃櫃位（無真實地址收集）',
   note: '本會員中心僅為前端原型展示，不收集或上傳任何真實個資。'
 };
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="雲朵紗質百褶半身裙">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9F0"/>
+      <stop offset="100%" stop-color="#F7E9E9"/>
+    </linearGradient>
+    <linearGradient id="tulle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F9E5E7"/>
+      <stop offset="55%" stop-color="#F2D0D4"/>
+      <stop offset="100%" stop-color="#FBF2F3" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="sh6" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#795B5A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg6)"/>
+  <ellipse cx="300" cy="680" rx="170" ry="22" fill="#E3CACA" opacity="0.5"/>
+  <g filter="url(#sh6)">
+    <!-- Skirt Hanger -->
+    <path d="M300 150 C300 132 316 128 316 140 C316 146 305 149 300 154" fill="none" stroke="#795B5A" stroke-width="3" stroke-linecap="round"/>
+    <line x1="190" y1="168" x2="410" y2="168" stroke="#9B7B7A" stroke-width="4" stroke-linecap="round"/>
+    <rect x="206" y="160" width="12" height="22" rx="3" fill="#795B5A"/>
+    <rect x="382" y="160" width="12" height="22" rx="3" fill="#795B5A"/>
+    <!-- Satin Waistband -->
+    <rect x="210" y="182" width="180" height="28" rx="4" fill="#E8BDC1" stroke="#BD8C91" stroke-width="1.5"/>
+    <!-- Sheer Layered Tulle Pleated Skirt -->
+    <path d="M210 210 C172 365 130 500 110 622 C230 662 370 662 490 622 C470 500 428 365 390 210 Z" fill="url(#tulle)" stroke="#D4A6AB" stroke-width="1.5"/>
+    <!-- Delicate Accordion Pleats -->
+    <g stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="2">
+      <line x1="230" y1="210" x2="152" y2="632"/>
+      <line x1="252" y1="210" x2="195" y2="642"/>
+      <line x1="276" y1="210" x2="245" y2="648"/>
+      <line x1="300" y1="210" x2="300" y2="650"/>
+      <line x1="324" y1="210" x2="355" y2="648"/>
+      <line x1="348" y1="210" x2="405" y2="642"/>
+      <line x1="370" y1="210" x2="448" y2="632"/>
+    </g>
+    <!-- Soft Sheer Hem Overlay -->
+    <path d="M104 612 Q200 656 300 648 Q400 656 496 612" fill="none" stroke="#FFF9F0" stroke-width="4" opacity="0.8"/>
+  </g>
+</svg>

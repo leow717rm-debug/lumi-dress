@@ -1,0 +1,5 @@
+免費雙平台 PWA 公開測試版（非正式商店）。
+將本資料夾內的檔案及 assets 資料夾上傳至 GitHub 公開 repository 根目錄，Settings > Pages > Source 選 Deploy from a branch，main / (root)，Save。若使用 GitHub Actions 則選 GitHub Actions 並使用附帶 workflow（勿同時使用兩種）。等待部署成功後使用 Pages 顯示的 HTTPS 網址。
+Android Chrome：開啟網址，選安裝 App 或瀏覽器選單的安裝應用程式。
+iPhone Safari：分享 > 加入主畫面，若有「以網頁 App 開啟」選項請啟用。
+僅供測試，不輸入真實個資、不付款。後台無權限保護，資料僅存本機，不跨裝置同步。公開版已移除未確認授權的照片。GitHub Pages 不用於正式電商交易。

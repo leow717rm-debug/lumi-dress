@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="法式方領針織連身裙">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9F0"/>
+      <stop offset="100%" stop-color="#F7E9E9"/>
+    </linearGradient>
+    <linearGradient id="knit" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F5E6DC"/>
+      <stop offset="50%" stop-color="#FFF7EF"/>
+      <stop offset="100%" stop-color="#EAD4C6"/>
+    </linearGradient>
+    <filter id="sh4" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#795B5A" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg4)"/>
+  <ellipse cx="300" cy="695" rx="145" ry="20" fill="#E3CEBE" opacity="0.5"/>
+  <g filter="url(#sh4)">
+    <path d="M300 90 C300 72 316 68 316 80 C316 86 305 89 300 94" fill="none" stroke="#795B5A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M214 142 L300 102 L386 142" fill="none" stroke="#9B7B7A" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Long Fitted Knit Sleeves -->
+    <path d="M222 146 L160 398 L192 408 L236 225 Z" fill="url(#knit)" stroke="#CFB7A6"/>
+    <path d="M378 146 L440 398 L408 408 L364 225 Z" fill="url(#knit)" stroke="#CFB7A6"/>
+    <!-- Square-neck Bodice & A-line Ribbed Knit Skirt -->
+    <path d="M222 146 L256 146 L256 206 Q300 212 344 206 L344 146 L378 146 L354 316 C382 435 405 555 418 655 C340 676 260 676 182 655 C195 555 218 435 246 316 Z" fill="url(#knit)" stroke="#CFB7A6" stroke-width="1.5"/>
+    <!-- Vertical Ribbing Texture -->
+    <g stroke="#D9C1B0" stroke-width="1.2" opacity="0.7">
+      <line x1="260" y1="220" x2="232" y2="660"/>
+      <line x1="280" y1="220" x2="266" y2="665"/>
+      <line x1="300" y1="220" x2="300" y2="668"/>
+      <line x1="320" y1="220" x2="334" y2="665"/>
+      <line x1="340" y1="220" x2="368" y2="660"/>
+    </g>
+    <!-- Waist Trim -->
+    <path d="M245 316 Q300 326 355 316" fill="none" stroke="#A68278" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-# LUMI DRESS
+# 晨光衣櫥
 
 > 讓每一天，都穿出自己的甜美。  
 > **Korean Sweet Fashion PWA Prototype（繁體中文・新台幣示範原型）**

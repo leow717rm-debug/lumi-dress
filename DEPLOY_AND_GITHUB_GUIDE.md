@@ -1,4 +1,4 @@
-# LUMI DRESS｜GitHub 更新與 NT$0 免費 HTTPS 部署／手機安裝方案
+# 晨光衣櫥｜GitHub 更新與 NT$0 免費 HTTPS 部署／手機安裝方案
 
 ## 一、NT$0 免費 HTTPS 部署方案比較
 
@@ -22,7 +22,7 @@
    git remote add origin https://github.com/leow717rm-debug/lumi-dress.git
    git checkout -b main
    git add .
-   git commit -m "feat: build LUMI DRESS Korean sweet PWA prototype"
+   git commit -m "feat: build 晨光衣櫥 Korean sweet PWA prototype"
    git push -u origin main
    ```
 3. 前往 GitHub 倉庫 **Settings → Pages**：
@@ -40,10 +40,10 @@
 1. 使用 **Safari** 開啟部署後的 HTTPS 網址。
 2. 點擊底部工具列的 **「分享」按鈕**（方框＋向上箭頭）。
 3. 向下滑動並點選 **「加入主畫面」**。
-4. 確認品牌圖示為 `icon-192.png`、名稱為 **LUMI DRESS** 後點擊「新增」。
+4. 確認品牌圖示為 `icon-192.png`、名稱為 **晨光衣櫥** 後點擊「新增」。
 5. 從手機桌面開啟 App 後，切換為飛航模式仍可正常瀏覽首頁、全館商品、收藏與購物車。
 
 ### Android（Chrome / Edge）
 1. 使用 **Chrome** 或 **Edge** 開啟 HTTPS 網址。
 2. 點擊頁面右上角 **「安裝 App」** 按鈕（觸發 `beforeinstallprompt` 原生安裝彈窗），或從瀏覽器選單點選 **「安裝應用程式」**。
-3. 安裝後桌面上會出現 **LUMI DRESS** 獨立圖示，啟動後為全螢幕 `standalone` 模式。
+3. 安裝後桌面上會出現 **晨光衣櫥** 獨立圖示，啟動後為全螢幕 `standalone` 模式。

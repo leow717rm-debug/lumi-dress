@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="櫻花刺繡雪紡荷葉襯衫">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7E9E9"/>
+      <stop offset="100%" stop-color="#FFF9F0"/>
+    </linearGradient>
+    <linearGradient id="blouse" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAF0EA"/>
+    </linearGradient>
+    <filter id="sh7" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#795B5A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg7)"/>
+  <ellipse cx="300" cy="605" rx="145" ry="20" fill="#E3CACA" opacity="0.5"/>
+  <g filter="url(#sh7)">
+    <path d="M300 120 C300 102 316 98 316 110 C316 116 305 119 300 124" fill="none" stroke="#795B5A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M204 176 L300 134 L396 176" fill="none" stroke="#9B7B7A" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Balloon Chiffon Sleeves -->
+    <path d="M210 180 C154 220 128 340 156 446 L196 446 C206 365 216 280 226 238 Z" fill="url(#blouse)" stroke="#D9C3B8"/>
+    <path d="M390 180 C446 220 472 340 444 446 L404 446 C394 365 384 280 374 238 Z" fill="url(#blouse)" stroke="#D9C3B8"/>
+    <!-- Blouse Body -->
+    <path d="M210 180 Q300 208 390 180 L382 496 Q300 518 218 496 Z" fill="url(#blouse)" stroke="#D9C3B8" stroke-width="1.5"/>
+    <!-- Ruffle Placket -->
+    <path d="M294 205 Q276 235 294 265 Q276 295 294 325 Q276 355 294 385" fill="none" stroke="#E8BFC2" stroke-width="3"/>
+    <path d="M306 205 Q324 235 306 265 Q324 295 306 325 Q324 355 306 385" fill="none" stroke="#E8BFC2" stroke-width="3"/>
+    <!-- Neck Ribbon Tie -->
+    <path d="M274 188 Q300 208 326 188" fill="none" stroke="#BA888D" stroke-width="3"/>
+    <path d="M298 198 L280 272 M302 198 L320 272" stroke="#BA888D" stroke-width="3" stroke-linecap="round"/>
+    <!-- Sakura Embroidery Motifs -->
+    <g fill="#EBB4BA" stroke="#B67C82" stroke-width="0.8">
+      <circle cx="250" cy="285" r="7"/>
+      <circle cx="350" cy="285" r="7"/>
+      <circle cx="244" cy="365" r="5"/>
+      <circle cx="356" cy="365" r="5"/>
+    </g>
+  </g>
+</svg>
