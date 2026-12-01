@@ -1,1 +1,129 @@
 
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F7E9E9">
+<title>LUMI DRESS</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #FFF9F0;
+  color: #795B5A;
+  padding-bottom: 85px;
+}
+header {
+  background: #F7E9E9;
+  text-align: center;
+  padding: 22px;
+  letter-spacing: 4px;
+  font-family: Georgia, serif;
+  font-size: 26px;
+}
+.hero {
+  background: linear-gradient(135deg,#F7E9E9,#FFF9F0);
+  text-align: center;
+  padding: 65px 20px;
+}
+h1 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  letter-spacing: 3px;
+}
+button {
+  background: #795B5A;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 14px 28px;
+  cursor: pointer;
+}
+section {
+  padding: 24px;
+  text-align: center;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 650px;
+  margin: auto;
+}
+.product {
+  background: white;
+  padding: 12px;
+  border-radius: 16px;
+}
+.photo {
+  background: #F7E9E9;
+  border-radius: 12px;
+  aspect-ratio: 3/4;
+  display: grid;
+  place-items: center;
+  font-size: 65px;
+}
+nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px 5px;
+  border-top: 1px solid #EADADA;
+}
+a {
+  color: #795B5A;
+  text-decoration: none;
+}
+</style>
+</head>
+<body>
+
+<header id="home">LUMI DRESS</header>
+
+<div class="hero">
+  <small>KOREAN SWEET FASHION</small>
+  <h1>LUMI DRESS</h1>
+  <p>Your Sweet Style, Your Way.</p>
+  <p>讓每一天，都穿出自己的甜美。</p>
+  <button onclick="location.hash='products'">
+    探索最新商品
+  </button>
+</div>
+
+<section id="products">
+  <h2>NEW ARRIVALS</h2>
+  <p>甜美新品・即將上市</p>
+  <div class="products">
+    <div class="product">
+      <div class="photo">👗</div>
+      <h3>韓系甜美洋裝</h3>
+      <p>敬請期待</p>
+    </div>
+    <div class="product">
+      <div class="photo">🎀</div>
+      <h3>浪漫蝴蝶結洋裝</h3>
+      <p>敬請期待</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>ABOUT LUMI</h2>
+  <p>專屬於你的韓系甜美女裝品牌。</p>
+  <small>© LUMI DRESS</small>
+</section>
+
+<nav>
+  <a href="#home">⌂ 首頁</a>
+  <a href="#products">♡ 商品</a>
+  <a href="#about">✿ 品牌</a>
+</nav>
+
+</body>
+</html>
+
